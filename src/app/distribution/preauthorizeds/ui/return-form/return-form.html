@@ -1,0 +1,8 @@
+<div class="card-return-preauthorized">
+    <app-shared-card>
+        <div class="card-content">
+            <app-shared-input type="number" label="Codigo remisión" placeholder="2xxxxxxx" [(ngModel)]="_input"></app-shared-input>
+            <app-shared-button label="Retornar" [disabled]="_buttonDisabled()" (clicked)="onClickButtonValidate()" ></app-shared-button>
+        </div>
+    </app-shared-card>
+</div>

@@ -1,0 +1,14 @@
+<div class="center-container">
+
+    <!-- <button  mat-button (click)="openDialog()">Abrir dialog</button> -->
+
+    <app-management-missing-base-form [routesOptions]="routes()" [missingTypesOptions]="missingTypes()"
+        (dataSelectedInvoice)="getInvoices($event)"></app-management-missing-base-form>
+    <mat-divider></mat-divider>
+
+    <app-management-missing-detail-form [_clientSelectDisabled]="_activeClientSelect()"
+        [_formMissingDetailDisabled]="_activeMissingForm()" [_clientsOptions]="_clientOptions()"
+        [_dataOfSelectedInvoiceFromInput]="_selectedClientInvoices()" (dataCreateMissing)="createMissing($event)"
+        (dataSelectedInvoice)="setSelectedClient($event)"
+        [_liableOptions]="_liableOptions()"></app-management-missing-detail-form>
+</div>

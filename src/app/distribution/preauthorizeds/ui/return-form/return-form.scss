@@ -1,0 +1,22 @@
+.card-return-preauthorized {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+}
+
+.showed-message {
+    margin-top: 15px;
+    color: green;
+    font-weight: bold;
+    // visibility: hidden;
+    display: none;
+}
